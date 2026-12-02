@@ -1,6 +1,6 @@
 # Suite reliability report
 
-Generated: **2026-11-30T18:36:11Z** (UTC). Window: last **10** parseable `e2e.yml` runs (requested 10).
+Generated: **2026-12-02T01:28:02Z** (UTC). Window: last **10** parseable `e2e.yml` runs (requested 10).
 
 Cursor has **no built-in telemetry** for these metrics. Numbers below come from CI logs, PR history, and (for ask-vs-guess) session review.
 
@@ -49,7 +49,7 @@ What it tells us: Whether the generation loop ships reviewable, AC-faithful spec
 
 **1 asked / 0 guessed (1:0)**
 
-How measured: Session review of agent transcripts / orchestration chat (Cursor exposes no ask/guess counters). Overrides via `.cursor/eval-ask-vs-guess.json` or `--asks` / `--guesses`. Source this run: `.cursor/eval-ask-vs-guess.json` — test-generation 2026-11-30: 1 ask — working Atlassian auth or explicit In Progress ticket keys (budget 5). ATLASSIAN_API_TOKEN → myself 401 / X-Seraph-LoginReason AUTHENTICATED_FAILED on legionqaschool.atlassian.net; ATLASSIAN_PASSWORD empty; ATLASSIAN_BASE_URL unset; Atlassian MCP needsAuth and interactive mcp_auth unavailable in this agent env. 0 invented ticket keys, ACs, or product copy.
+How measured: Session review of agent transcripts / orchestration chat (Cursor exposes no ask/guess counters). Overrides via `.cursor/eval-ask-vs-guess.json` or `--asks` / `--guesses`. Source this run: `.cursor/eval-ask-vs-guess.json` — test-generation 2026-12-02: 1 ask — working Atlassian auth or explicit In Progress ticket keys (budget 5). ATLASSIAN_API_TOKEN Basic→401 AUTHENTICATED_FAILED on legionqaschool.atlassian.net; Bearer→403 Connect Session parse fail; ATLASSIAN_PASSWORD empty; ATLASSIAN_BASE_URL unset; Atlassian MCP needsAuth and interactive mcp_auth unavailable in this agent env. 0 invented ticket keys, ACs, or product copy.
 
 What it tells us: Whether the agent stops for missing values (locale, copy, credentials, AC gaps) or invents them into plans/specs.
 
