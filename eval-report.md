@@ -1,6 +1,6 @@
 # Suite reliability report
 
-Generated: **2026-12-07T18:41:13Z** (UTC). Window: last **10** parseable `e2e.yml` runs (requested 10).
+Generated: **2026-12-08T17:47:59Z** (UTC). Window: last **10** parseable `e2e.yml` runs (requested 10).
 
 Cursor has **no built-in telemetry** for these metrics. Numbers below come from CI logs, PR history, and (for ask-vs-guess) session review.
 
@@ -49,7 +49,7 @@ What it tells us: Whether the generation loop ships reviewable, AC-faithful spec
 
 **1 asked / 0 guessed (1:0)**
 
-How measured: Session review of agent transcripts / orchestration chat (Cursor exposes no ask/guess counters). Overrides via `.cursor/eval-ask-vs-guess.json` or `--asks` / `--guesses`. Source this run: `.cursor/eval-ask-vs-guess.json` — test-generation 2026-12-07: 1 ask — working Atlassian auth (or explicit In Progress DS-* keys with ACs, budget 5). ATLASSIAN_API_TOKEN Basic→401 on legionqaschool.atlassian.net /rest/api/3/myself for ATLASSIAN_EMAIL (anonymous JQL status="In Progress" returns 200 []; DS-1 404); Basic and Bearer→401 on api.atlassian.com/ex/jira/<cloudId>; ATLASSIAN_PASSWORD empty; ATLASSIAN_BASE_URL unset; Atlassian MCP needsAuth. No plans, specs, branches, or PRs created. 0 invented ticket keys, ACs, or product copy.
+How measured: Session review of agent transcripts / orchestration chat (Cursor exposes no ask/guess counters). Overrides via `.cursor/eval-ask-vs-guess.json` or `--asks` / `--guesses`. Source this run: `.cursor/eval-ask-vs-guess.json` — test-generation 2026-12-08: 1 ask — working Atlassian auth (or explicit In Progress DS-* keys with ACs, budget 5). ATLASSIAN_API_TOKEN Basic→401 on legionqaschool.atlassian.net /rest/api/3/myself for ATLASSIAN_EMAIL; anonymous JQL status="In Progress" returns 200 []; project DS / DS-1 → 404; ATLASSIAN_PASSWORD empty; ATLASSIAN_BASE_URL unset; Atlassian MCP needsAuth and interactive mcp_auth unavailable in this agent environment. No plans, specs, branches, or PRs created. 0 invented ticket keys, ACs, or product copy.
 
 What it tells us: Whether the agent stops for missing values (locale, copy, credentials, AC gaps) or invents them into plans/specs.
 
