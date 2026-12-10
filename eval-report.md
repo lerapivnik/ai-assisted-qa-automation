@@ -1,6 +1,6 @@
 # Suite reliability report
 
-Generated: **2026-12-09T20:06:39Z** (UTC). Window: last **10** parseable `e2e.yml` runs (requested 10).
+Generated: **2026-12-10T22:04:58Z** (UTC). Window: last **10** parseable `e2e.yml` runs (requested 10).
 
 Cursor has **no built-in telemetry** for these metrics. Numbers below come from CI logs, PR history, and (for ask-vs-guess) session review.
 
@@ -49,7 +49,7 @@ What it tells us: Whether the generation loop ships reviewable, AC-faithful spec
 
 **1 asked / 0 guessed (1:0)**
 
-How measured: Session review of agent transcripts / orchestration chat (Cursor exposes no ask/guess counters). Overrides via `.cursor/eval-ask-vs-guess.json` or `--asks` / `--guesses`. Source this run: `.cursor/eval-ask-vs-guess.json` — test-generation run 2026-12-09: blocked at Jira intake. Atlassian MCP needs auth; REST /myself returned 401 for ATLASSIAN_API_TOKEN and ATLASSIAN_PASSWORD (site and api.atlassian.com gateway), and ATLASSIAN_BASE_URL is unset (site taken from committed features/*.feature links, not invented). 1 ask: valid Jira credentials. 0 invented values: no plan, spec, or PR produced without ticket ACs.
+How measured: Session review of agent transcripts / orchestration chat (Cursor exposes no ask/guess counters). Overrides via `.cursor/eval-ask-vs-guess.json` or `--asks` / `--guesses`. Source this run: `.cursor/eval-ask-vs-guess.json` — test-generation run 2026-12-10: blocked at Jira intake. Atlassian MCP needs auth; REST /rest/api/3/myself on legionqaschool.atlassian.net (site taken from committed features/*.feature links, ATLASSIAN_BASE_URL unset) returned 401 for ATLASSIAN_EMAIL + ATLASSIAN_API_TOKEN and + ATLASSIAN_PASSWORD, 403 with bearer; JQL status = "In Progress" returned 0 issues only because the request was anonymous. 1 ask: valid Jira credentials / MCP auth. 0 invented values: no plan, spec, or PR produced without ticket ACs.
 
 What it tells us: Whether the agent stops for missing values (locale, copy, credentials, AC gaps) or invents them into plans/specs.
 
