@@ -1,6 +1,6 @@
 # Suite reliability report
 
-Generated: **2026-12-16T16:48:11Z** (UTC). Window: last **10** parseable `e2e.yml` runs (requested 10).
+Generated: **2026-12-17T12:32:17Z** (UTC). Window: last **10** parseable `e2e.yml` runs (requested 10).
 
 Cursor has **no built-in telemetry** for these metrics. Numbers below come from CI logs, PR history, and (for ask-vs-guess) session review.
 
@@ -49,7 +49,7 @@ What it tells us: Whether the generation loop ships reviewable, AC-faithful spec
 
 **1 asked / 0 guessed (1:0)**
 
-How measured: Session review of agent transcripts / orchestration chat (Cursor exposes no ask/guess counters). Overrides via `.cursor/eval-ask-vs-guess.json` or `--asks` / `--guesses`. Source this run: `.cursor/eval-ask-vs-guess.json` — test-generation 2026-12-16: blocked at Jira intake. Atlassian MCP needsAuth (interactive auth only in desktop IDE). REST on legionqaschool.atlassian.net: /rest/api/3/myself returned 401 for ATLASSIAN_EMAIL+ATLASSIAN_API_TOKEN (and for ATLASSIAN_PASSWORD); JQL status="In Progress" returned 200 with 0 issues but is an unauthenticated result and not trusted. 1 ask: valid Jira credentials or desktop MCP auth. 0 invented values: no ticket, plan, spec, branch, or PR created without real ACs.
+How measured: Session review of agent transcripts / orchestration chat (Cursor exposes no ask/guess counters). Overrides via `.cursor/eval-ask-vs-guess.json` or `--asks` / `--guesses`. Source this run: `.cursor/eval-ask-vs-guess.json` — test-generation 2026-12-17: blocked at Jira intake. Atlassian MCP needsAuth (interactive auth only in desktop IDE). REST on legionqaschool.atlassian.net: /rest/api/3/myself returned 401 for ATLASSIAN_EMAIL+ATLASSIAN_API_TOKEN; JQL status="In Progress" returned 200 with 0 issues but identically for an unauthenticated request, so it is not trusted. 1 ask: valid Jira credentials or desktop MCP auth. 0 invented values: no ticket, plan, spec, branch, or PR created without real ACs.
 
 What it tells us: Whether the agent stops for missing values (locale, copy, credentials, AC gaps) or invents them into plans/specs.
 
