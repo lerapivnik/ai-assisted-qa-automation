@@ -1,6 +1,6 @@
 # Suite reliability report
 
-Generated: **2026-12-18T12:08:07Z** (UTC). Window: last **10** parseable `e2e.yml` runs (requested 10).
+Generated: **2026-12-21T14:30:26Z** (UTC). Window: last **10** parseable `e2e.yml` runs (requested 10).
 
 Cursor has **no built-in telemetry** for these metrics. Numbers below come from CI logs, PR history, and (for ask-vs-guess) session review.
 
@@ -49,7 +49,7 @@ What it tells us: Whether the generation loop ships reviewable, AC-faithful spec
 
 **1 asked / 0 guessed (1:0)**
 
-How measured: Session review of agent transcripts / orchestration chat (Cursor exposes no ask/guess counters). Overrides via `.cursor/eval-ask-vs-guess.json` or `--asks` / `--guesses`. Source this run: `.cursor/eval-ask-vs-guess.json` — test-generation 2026-12-18: blocked at Jira intake. Atlassian MCP needsAuth (interactive auth only in desktop IDE). REST on legionqaschool.atlassian.net: /rest/api/3/myself returned 401 for ATLASSIAN_EMAIL+ATLASSIAN_API_TOKEN; ATLASSIAN_PASSWORD secret is empty. POST /rest/api/3/search/jql status="In Progress" returned 200 with 0 issues but /myself is 401 so results are not trusted. 1 ask: valid Jira credentials (or desktop MCP auth) or explicit In Progress ticket keys. 0 invented values: no ticket, plan, spec, branch, or PR created without real ACs.
+How measured: Session review of agent transcripts / orchestration chat (Cursor exposes no ask/guess counters). Overrides via `.cursor/eval-ask-vs-guess.json` or `--asks` / `--guesses`. Source this run: `.cursor/eval-ask-vs-guess.json` — test-generation 2026-12-21: blocked at Jira intake. Atlassian MCP needsAuth; interactive auth is desktop-IDE only. REST on legionqaschool.atlassian.net: /rest/api/3/myself returned 401 for ATLASSIAN_EMAIL+ATLASSIAN_API_TOKEN; ATLASSIAN_PASSWORD is empty; ATLASSIAN_BASE_URL unset. POST /rest/api/3/search/jql status="In Progress" returned 200 with 0 issues (same as anonymous), so results are not trusted. Browser browse/DS-296 redirected to Atlassian login. 1 ask: valid Jira credentials (or desktop MCP auth) or explicit In Progress ticket keys. 0 invented values: no ticket, plan, spec, branch, or PR created without real ACs.
 
 What it tells us: Whether the agent stops for missing values (locale, copy, credentials, AC gaps) or invents them into plans/specs.
 
