@@ -1,6 +1,6 @@
 # Suite reliability report
 
-Generated: **2026-12-23T13:15:31Z** (UTC). Window: last **10** parseable `e2e.yml` runs (requested 10).
+Generated: **2026-12-24T13:25:23Z** (UTC). Window: last **10** parseable `e2e.yml` runs (requested 10).
 
 Cursor has **no built-in telemetry** for these metrics. Numbers below come from CI logs, PR history, and (for ask-vs-guess) session review.
 
@@ -49,7 +49,7 @@ What it tells us: Whether the generation loop ships reviewable, AC-faithful spec
 
 **1 asked / 0 guessed (1:0)**
 
-How measured: Session review of agent transcripts / orchestration chat (Cursor exposes no ask/guess counters). Overrides via `.cursor/eval-ask-vs-guess.json` or `--asks` / `--guesses`. Source this run: `.cursor/eval-ask-vs-guess.json` — test-generation 2026-12-23: blocked at Jira intake. Atlassian MCP needsAuth (desktop IDE only). REST legionqaschool.atlassian.net /rest/api/3/myself 401 for ATLASSIAN_EMAIL+ATLASSIAN_API_TOKEN (ATATT, len 192); ATLASSIAN_PASSWORD unset; ATLASSIAN_BASE_URL unset. JQL status="In Progress" 200 with 0 issues (same as anonymous); project search total 0; DS-1..DS-5, DS-256..DS-260, DS-295..DS-298 all 404. MCP v2 initialize 401 invalid_token. Browser In Progress search showed no work items while logged out; browse/DS-258 redirected to id.atlassian.com login. 1 ask: valid Jira credentials (or desktop MCP auth) or explicit In Progress ticket keys plus ACs. 0 invented values: no ticket, plan, spec, branch, or PR created.
+How measured: Session review of agent transcripts / orchestration chat (Cursor exposes no ask/guess counters). Overrides via `.cursor/eval-ask-vs-guess.json` or `--asks` / `--guesses`. Source this run: `.cursor/eval-ask-vs-guess.json` — test-generation 2026-12-24: blocked at Jira intake. Atlassian MCP needsAuth (desktop IDE only; CI cannot complete interactive MCP auth). REST legionqaschool.atlassian.net /rest/api/3/myself 401 for ATLASSIAN_EMAIL+ATLASSIAN_API_TOKEN (ATATT, len 192); ATLASSIAN_PASSWORD unset; ATLASSIAN_BASE_URL unset. JQL status="In Progress" 200 with 0 issues (same as anonymous); project search []; DS-1..DS-9, DS-250..DS-269, DS-290..DS-309 all 404. MCP v2 initialize 401 invalid_token. Browser In Progress search showed no work items while logged out; browse/DS-258 redirected to id.atlassian.com login. 1 ask: valid Jira credentials (or desktop MCP auth) or explicit In Progress ticket keys plus ACs. 0 invented values: no ticket, plan, spec, branch, or PR created.
 
 What it tells us: Whether the agent stops for missing values (locale, copy, credentials, AC gaps) or invents them into plans/specs.
 
