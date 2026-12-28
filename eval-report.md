@@ -1,6 +1,6 @@
 # Suite reliability report
 
-Generated: **2026-12-25T13:13:34Z** (UTC). Window: last **10** parseable `e2e.yml` runs (requested 10).
+Generated: **2026-12-28T15:45:27Z** (UTC). Window: last **10** parseable `e2e.yml` runs (requested 10).
 
 Cursor has **no built-in telemetry** for these metrics. Numbers below come from CI logs, PR history, and (for ask-vs-guess) session review.
 
@@ -47,9 +47,9 @@ What it tells us: Whether the generation loop ships reviewable, AC-faithful spec
 
 ## Ask-vs-guess
 
-**1 asked / 0 guessed (1:0)**
+**1 asked / 2 guessed (1:2)**
 
-How measured: Session review of agent transcripts / orchestration chat (Cursor exposes no ask/guess counters). Overrides via `.cursor/eval-ask-vs-guess.json` or `--asks` / `--guesses`. Source this run: `.cursor/eval-ask-vs-guess.json` — test-generation 2026-12-25: blocked at Jira intake. Atlassian MCP needsAuth (desktop IDE only; CI cannot complete interactive MCP auth). REST legionqaschool.atlassian.net /rest/api/3/myself 401 for ATLASSIAN_EMAIL+ATLASSIAN_API_TOKEN (ATATT, len 192); ATLASSIAN_PASSWORD unset; ATLASSIAN_BASE_URL unset. JQL status="In Progress" 200 with 0 issues (same as anonymous); project search []; DS-250, DS-256, DS-258, DS-260, DS-295..DS-300 all 404. MCP v1 tools/list returned only 4 unauthenticated tools (getJiraIssue not found); MCP v2 initialize 401 invalid_token. Browser In Progress search showed no work items while logged out; browse/DS-258 redirected to id.atlassian.com login. 1 ask: valid Jira credentials (or desktop MCP auth) or explicit In Progress ticket keys plus ACs. 0 invented values: no ticket, plan, spec, branch, or PR created.
+How measured: Session review of agent transcripts / orchestration chat (Cursor exposes no ask/guess counters). Overrides via `.cursor/eval-ask-vs-guess.json` or `--asks` / `--guesses`. Source this run: `.cursor/eval-ask-vs-guess.json` — Rolling session review (orchestration/generation chats + this eval setup): 1 explicit ask (exploratory-charter skill location: project vs personal); 2 invented values (DS-296 field-preservation asserts later triaged as invented; smoke/sanity/regression tag map applied across the suite without confirming each classification). This eval-report session invented no product values (metrics measured from CI/PR/session evidence).
 
 What it tells us: Whether the agent stops for missing values (locale, copy, credentials, AC gaps) or invents them into plans/specs.
 
