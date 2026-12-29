@@ -1,6 +1,6 @@
 # Suite reliability report
 
-Generated: **2026-12-28T15:45:27Z** (UTC). Window: last **10** parseable `e2e.yml` runs (requested 10).
+Generated: **2026-12-29T14:42:02Z** (UTC). Window: last **10** parseable `e2e.yml` runs (requested 10).
 
 Cursor has **no built-in telemetry** for these metrics. Numbers below come from CI logs, PR history, and (for ask-vs-guess) session review.
 
@@ -47,9 +47,9 @@ What it tells us: Whether the generation loop ships reviewable, AC-faithful spec
 
 ## Ask-vs-guess
 
-**1 asked / 2 guessed (1:2)**
+**1 asked / 0 guessed (1:0)**
 
-How measured: Session review of agent transcripts / orchestration chat (Cursor exposes no ask/guess counters). Overrides via `.cursor/eval-ask-vs-guess.json` or `--asks` / `--guesses`. Source this run: `.cursor/eval-ask-vs-guess.json` — Rolling session review (orchestration/generation chats + this eval setup): 1 explicit ask (exploratory-charter skill location: project vs personal); 2 invented values (DS-296 field-preservation asserts later triaged as invented; smoke/sanity/regression tag map applied across the suite without confirming each classification). This eval-report session invented no product values (metrics measured from CI/PR/session evidence).
+How measured: Session review of agent transcripts / orchestration chat (Cursor exposes no ask/guess counters). Overrides via `.cursor/eval-ask-vs-guess.json` or `--asks` / `--guesses`. Source this run: `.cursor/eval-ask-vs-guess.json` — Test-generation run stopped at intake: Atlassian MCP unauthenticated and Jira rejected ATLASSIAN_EMAIL/ATLASSIAN_API_TOKEN (401). 1 ask for working Jira credentials; no tickets, plans, or values were invented.
 
 What it tells us: Whether the agent stops for missing values (locale, copy, credentials, AC gaps) or invents them into plans/specs.
 
