@@ -1,6 +1,6 @@
 # Suite reliability report
 
-Generated: **2026-12-31T14:01:28Z** (UTC). Window: last **10** parseable `e2e.yml` runs (requested 10).
+Generated: **2027-01-01T14:39:35Z** (UTC). Window: last **10** parseable `e2e.yml` runs (requested 10).
 
 Cursor has **no built-in telemetry** for these metrics. Numbers below come from CI logs, PR history, and (for ask-vs-guess) session review.
 
@@ -49,7 +49,7 @@ What it tells us: Whether the generation loop ships reviewable, AC-faithful spec
 
 **1 asked / 0 guessed (1:0)**
 
-How measured: Session review of agent transcripts / orchestration chat (Cursor exposes no ask/guess counters). Overrides via `.cursor/eval-ask-vs-guess.json` or `--asks` / `--guesses`. Source this run: `.cursor/eval-ask-vs-guess.json` — Test-generation run stopped at intake: Atlassian MCP unauthenticated; Jira REST at legionqaschool.atlassian.net rejected ATLASSIAN_EMAIL/ATLASSIAN_API_TOKEN (myself 401 AUTHENTICATED_FAILED; anonymous project list empty; search/jql returned no issues). ATLASSIAN_BASE_URL unset; ATLASSIAN_PASSWORD empty so UI login could not finish. 1 ask for working Jira credentials and MCP auth; no tickets, plans, or product values were invented.
+How measured: Session review of agent transcripts / orchestration chat (Cursor exposes no ask/guess counters). Overrides via `.cursor/eval-ask-vs-guess.json` or `--asks` / `--guesses`. Source this run: `.cursor/eval-ask-vs-guess.json` — Test-generation run stopped at intake: Atlassian MCP unauthenticated; Jira REST at legionqaschool.atlassian.net (from feature-file URLs; ATLASSIAN_BASE_URL unset) rejected ATLASSIAN_EMAIL/ATLASSIAN_API_TOKEN (myself 401 AUTHENTICATED_FAILED; cloud gateway 401; anonymous project list empty; DS-1 404). Browse DS-1 redirected to Atlassian login. ATLASSIAN_PASSWORD unset so UI login could not finish. Empty In Progress search treated as no visibility, not an empty backlog. 1 ask for working Jira credentials and MCP auth; no tickets, plans, or product values were invented.
 
 What it tells us: Whether the agent stops for missing values (locale, copy, credentials, AC gaps) or invents them into plans/specs.
 
